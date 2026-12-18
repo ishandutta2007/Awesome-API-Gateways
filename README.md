@@ -128,6 +128,9 @@ Curated open-source API gateways and cloud-native proxies, sorted by GitHub_Star
 20. **[WSO2 API Manager Core (OSS)](https://github.com/wso2/product-apim)** [![GitHub_Stars](https://img.shields.io/github/stars/wso2/product-apim?style=social&color=white)](https://github.com/wso2/product-apim/stargazers)  
     **Complete open-source enterprise API lifecycle management suite** (Apache-2.0). Provides API Publisher, Developer Portal, Gateway, and Analytics for REST, GraphQL, WebSocket, and streaming events.
 
+21. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    **MIT-licensed, self-hosted AI API gateway and token relay** (MIT). Written in Go and React, with OpenAI and Anthropic compatibility, multi-upstream key pools and automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
 ---
 
 ## 🛠️ Frameworks & Architecture Recommendations
